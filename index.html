@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumus Matematika Lengkap</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">📐</span>
+                <span class="logo-text">Rumus Matematika</span>
+            </div>
+            <div class="nav-search">
+                <input type="text" id="searchInput" placeholder="Cari rumus..." class="search-input">
+                <button class="search-btn" id="searchBtn">🔍</button>
+            </div>
+            <div class="nav-actions">
+                <button class="dark-mode-toggle" id="darkModeToggle">
+                    <span class="mode-icon">🌙</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <ul class="sidebar-menu">
+            <li><a href="#beranda" class="menu-link active" data-page="beranda">🏠 Beranda</a></li>
+            <li><a href="#aljabar" class="menu-link" data-page="aljabar">🔢 Aljabar</a></li>
+            <li><a href="#geometri" class="menu-link" data-page="geometri">📐 Geometri</a></li>
+            <li><a href="#trigonometri" class="menu-link" data-page="trigonometri">📊 Trigonometri</a></li>
+            <li><a href="#kalkulus" class="menu-link" data-page="kalkulus">∫ Kalkulus</a></li>
+            <li><a href="#statistika" class="menu-link" data-page="statistika">📈 Statistika</a></li>
+            <li><a href="#fisika" class="menu-link" data-page="fisika">⚛️ Fisika Matematika</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="content-wrapper" id="contentWrapper">
+            <!-- Beranda -->
+            <section id="beranda" class="page-section active">
+                <div class="hero-section">
+                    <h1 class="hero-title">Rumus Matematika Lengkap</h1>
+                    <p class="hero-subtitle">Kumpulan rumus dan penjelasan dari tingkat dasar hingga lanjutan</p>
+                </div>
+                
+                <div class="category-grid">
+                    <div class="category-card" data-category="aljabar">
+                        <div class="card-icon">🔢</div>
+                        <h3>Aljabar</h3>
+                        <p>Persamaan, faktorisasi, barisan & deret</p>
+                    </div>
+                    <div class="category-card" data-category="geometri">
+                        <div class="card-icon">📐</div>
+                        <h3>Geometri</h3>
+                        <p>Luas, keliling, volume bangun</p>
+                    </div>
+                    <div class="category-card" data-category="trigonometri">
+                        <div class="card-icon">📊</div>
+                        <h3>Trigonometri</h3>
+                        <p>Sin, cos, tan, identitas trigonometri</p>
+                    </div>
+                    <div class="category-card" data-category="kalkulus">
+                        <div class="card-icon">∫</div>
+                        <h3>Kalkulus</h3>
+                        <p>Limit, turunan, integral</p>
+                    </div>
+                    <div class="category-card" data-category="statistika">
+                        <div class="card-icon">📈</div>
+                        <h3>Statistika</h3>
+                        <p>Mean, median, peluang, distribusi</p>
+                    </div>
+                    <div class="category-card" data-category="fisika">
+                        <div class="card-icon">⚛️</div>
+                        <h3>Fisika Matematika</h3>
+                        <p>Vektor, gerak, energi, momentum</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Aljabar -->
+            <section id="aljabar" class="page-section">
+                <h1 class="section-title">Aljabar</h1>
+                
+                <div class="formula-grid">
+                    <div class="formula-card" data-keywords="operasi bilangan komutatif asosiatif distributif">
+                        <h3 class="formula-title">Operasi Bilangan</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(a + b = b + a\) (Komutatif)</p>
+                            <p class="formula-math">\((a + b) + c = a + (b + c)\) (Asosiatif)</p>
+                            <p class="formula-math">\(a \times (b + c) = ab + ac\) (Distributif)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Sifat-sifat dasar operasi bilangan yang berlaku untuk penjumlahan dan perkalian.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(3 \times (4 + 5) = 3 \times 4 + 3 \times 5 = 27\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="faktorisasi kuadrat selisih jumlah">
+                        <h3 class="formula-title">Faktorisasi</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(a^2 - b^2 = (a + b)(a - b)\)</p>
+                            <p class="formula-math">\(a^2 + 2ab + b^2 = (a + b)^2\)</p>
+                            <p class="formula-math">\(a^2 - 2ab + b^2 = (a - b)^2\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Teknik mengubah bentuk aljabar menjadi perkalian faktor-faktor.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(x^2 - 9 = (x + 3)(x - 3)\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="persamaan linear satu variabel">
+                        <h3 class="formula-title">Persamaan Linear</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(ax + b = c\)</p>
+                            <p class="formula-math">\(x = \frac{c - b}{a}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Persamaan dengan pangkat tertinggi 1, diselesaikan dengan isolasi variabel.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(2x + 3 = 11 \Rightarrow x = 4\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="persamaan kuadrat abc diskriminan">
+                        <h3 class="formula-title">Persamaan Kuadrat</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(ax^2 + bx + c = 0\)</p>
+                            <p class="formula-math">\(x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}\)</p>
+                            <p class="formula-math">Diskriminan: \(D = b^2 - 4ac\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Persamaan pangkat dua dengan rumus ABC. Jika D > 0 ada 2 akar real, D = 0 ada 1 akar kembar, D < 0 tidak ada akar real.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(x^2 - 5x + 6 = 0 \Rightarrow x = 2\) atau \(x = 3\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="barisan aritmatika suku beda jumlah">
+                        <h3 class="formula-title">Barisan Aritmatika</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(U_n = a + (n-1)b\)</p>
+                            <p class="formula-math">\(S_n = \frac{n}{2}(2a + (n-1)b)\)</p>
+                            <p class="formula-math">\(S_n = \frac{n}{2}(U_1 + U_n)\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Barisan dengan selisih antar suku tetap. a = suku pertama, b = beda, n = banyak suku.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> 2, 5, 8, 11... \(U_5 = 2 + 4(3) = 14\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="barisan geometri rasio">
+                        <h3 class="formula-title">Barisan Geometri</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(U_n = ar^{n-1}\)</p>
+                            <p class="formula-math">\(S_n = \frac{a(r^n - 1)}{r - 1}\) untuk \(r > 1\)</p>
+                            <p class="formula-math">\(S_\infty = \frac{a}{1 - r}\) untuk \(|r| < 1\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Barisan dengan rasio antar suku tetap. a = suku pertama, r = rasio.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> 3, 6, 12, 24... \(U_5 = 3 \times 2^4 = 48\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="eksponen pangkat">
+                        <h3 class="formula-title">Sifat Eksponen</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(a^m \times a^n = a^{m+n}\)</p>
+                            <p class="formula-math">\(\frac{a^m}{a^n} = a^{m-n}\)</p>
+                            <p class="formula-math">\((a^m)^n = a^{mn}\)</p>
+                            <p class="formula-math">\(a^0 = 1\), \(a^{-n} = \frac{1}{a^n}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Aturan perpangkatan bilangan untuk menyederhanakan perhitungan.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(2^3 \times 2^2 = 2^5 = 32\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="logaritma log ln">
+                        <h3 class="formula-title">Logaritma</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(^a\log bc = ^a\log b + ^a\log c\)</p>
+                            <p class="formula-math">\(^a\log \frac{b}{c} = ^a\log b - ^a\log c\)</p>
+                            <p class="formula-math">\(^a\log b^n = n \cdot ^a\log b\)</p>
+                            <p class="formula-math">\(^a\log b = \frac{^c\log b}{^c\log a}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Operasi kebalikan dari eksponen. \(^a\log b = c\) berarti \(a^c = b\).
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(^2\log 8 = 3\) karena \(2^3 = 8\)
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Geometri -->
+            <section id="geometri" class="page-section">
+                <h1 class="section-title">Geometri</h1>
+                
+                <h2 class="subsection-title">Bangun Datar</h2>
+                <div class="formula-grid">
+                    <div class="formula-card" data-keywords="persegi luas keliling">
+                        <h3 class="formula-title">Persegi</h3>
+                        <div class="shape-illustration">■</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Luas: \(L = s^2\)</p>
+                            <p class="formula-math">Keliling: \(K = 4s\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun datar dengan 4 sisi sama panjang dan 4 sudut siku-siku.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(s = 5\text{ cm} \Rightarrow L = 25\text{ cm}^2\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="persegi panjang luas keliling">
+                        <h3 class="formula-title">Persegi Panjang</h3>
+                        <div class="shape-illustration">▬</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Luas: \(L = p \times l\)</p>
+                            <p class="formula-math">Keliling: \(K = 2(p + l)\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun datar dengan sisi berhadapan sama panjang dan 4 sudut siku-siku.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(p = 8, l = 5 \Rightarrow L = 40\text{ cm}^2\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="segitiga luas keliling">
+                        <h3 class="formula-title">Segitiga</h3>
+                        <div class="shape-illustration">△</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Luas: \(L = \frac{1}{2} \times a \times t\)</p>
+                            <p class="formula-math">Keliling: \(K = a + b + c\)</p>
+                            <p class="formula-math">Heron: \(L = \sqrt{s(s-a)(s-b)(s-c)}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun datar dengan 3 sisi dan 3 sudut. Rumus Heron digunakan jika diketahui ketiga sisi.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(a = 6, t = 4 \Rightarrow L = 12\text{ cm}^2\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="lingkaran luas keliling">
+                        <h3 class="formula-title">Lingkaran</h3>
+                        <div class="shape-illustration">●</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Luas: \(L = \pi r^2\)</p>
+                            <p class="formula-math">Keliling: \(K = 2\pi r = \pi d\)</p>
+                            <p class="formula-math">\(\pi \approx 3.14\) atau \(\frac{22}{7}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun datar dengan semua titik berjarak sama dari pusat. r = jari-jari, d = diameter.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(r = 7\text{ cm} \Rightarrow L = 154\text{ cm}^2\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="trapesium luas keliling">
+                        <h3 class="formula-title">Trapesium</h3>
+                        <div class="shape-illustration">⏢</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Luas: \(L = \frac{1}{2}(a + b) \times t\)</p>
+                            <p class="formula-math">Keliling: \(K = a + b + c + d\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun datar dengan sepasang sisi sejajar. a dan b = sisi sejajar, t = tinggi.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(a = 8, b = 4, t = 5 \Rightarrow L = 30\text{ cm}^2\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="jajar genjang luas keliling">
+                        <h3 class="formula-title">Jajar Genjang</h3>
+                        <div class="shape-illustration">▱</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Luas: \(L = a \times t\)</p>
+                            <p class="formula-math">Keliling: \(K = 2(a + b)\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun datar dengan sisi berhadapan sejajar dan sama panjang.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(a = 10, t = 6 \Rightarrow L = 60\text{ cm}^2\)
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="subsection-title">Bangun Ruang</h2>
+                <div class="formula-grid">
+                    <div class="formula-card" data-keywords="kubus volume luas permukaan">
+                        <h3 class="formula-title">Kubus</h3>
+                        <div class="shape-illustration">⬛</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Volume: \(V = s^3\)</p>
+                            <p class="formula-math">Luas Permukaan: \(LP = 6s^2\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun ruang dengan 6 sisi berbentuk persegi yang sama besar.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(s = 4\text{ cm} \Rightarrow V = 64\text{ cm}^3\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="balok volume luas permukaan">
+                        <h3 class="formula-title">Balok</h3>
+                        <div class="shape-illustration">▬</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Volume: \(V = p \times l \times t\)</p>
+                            <p class="formula-math">LP: \(2(pl + pt + lt)\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun ruang dengan 6 sisi berbentuk persegi panjang.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(p=5, l=3, t=2 \Rightarrow V = 30\text{ cm}^3\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="bola volume luas permukaan">
+                        <h3 class="formula-title">Bola</h3>
+                        <div class="shape-illustration">⚫</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Volume: \(V = \frac{4}{3}\pi r^3\)</p>
+                            <p class="formula-math">Luas Permukaan: \(LP = 4\pi r^2\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun ruang dengan semua titik berjarak sama dari pusat.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(r = 3\text{ cm} \Rightarrow V \approx 113\text{ cm}^3\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="tabung silinder volume luas permukaan">
+                        <h3 class="formula-title">Tabung (Silinder)</h3>
+                        <div class="shape-illustration">⬮</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Volume: \(V = \pi r^2 t\)</p>
+                            <p class="formula-math">LP: \(2\pi r(r + t)\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun ruang dengan alas dan tutup berbentuk lingkaran.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(r=7, t=10 \Rightarrow V = 1540\text{ cm}^3\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="kerucut volume luas permukaan">
+                        <h3 class="formula-title">Kerucut</h3>
+                        <div class="shape-illustration">▲</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Volume: \(V = \frac{1}{3}\pi r^2 t\)</p>
+                            <p class="formula-math">LP: \(\pi r(r + s)\)</p>
+                            <p class="formula-math">Garis pelukis: \(s = \sqrt{r^2 + t^2}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun ruang dengan alas lingkaran dan puncak berbentuk titik.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(r=3, t=4 \Rightarrow V \approx 37.7\text{ cm}^3\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="limas volume luas permukaan">
+                        <h3 class="formula-title">Limas</h3>
+                        <div class="shape-illustration">🔺</div>
+                        <div class="formula-content">
+                            <p class="formula-math">Volume: \(V = \frac{1}{3} \times L_{alas} \times t\)</p>
+                            <p class="formula-math">LP: \(L_{alas} + L_{selimut}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Bangun ruang dengan alas segi-n dan sisi tegak berbentuk segitiga.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> Limas persegi \(s=6, t=4 \Rightarrow V = 48\text{ cm}^3\)
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Trigonometri -->
+            <section id="trigonometri" class="page-section">
+                <h1 class="section-title">Trigonometri</h1>
+                
+                <div class="formula-grid">
+                    <div class="formula-card" data-keywords="sin cos tan trigonometri dasar">
+                        <h3 class="formula-title">Perbandingan Dasar</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\sin \theta = \frac{depan}{miring}\)</p>
+                            <p class="formula-math">\(\cos \theta = \frac{samping}{miring}\)</p>
+                            <p class="formula-math">\(\tan \theta = \frac{depan}{samping}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Perbandingan sisi-sisi pada segitiga siku-siku terhadap sudut.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> Pada segitiga 3-4-5: \(\sin \theta = \frac{3}{5} = 0.6\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="identitas pythagoras trigonometri">
+                        <h3 class="formula-title">Identitas Pythagorean</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\sin^2 \theta + \cos^2 \theta = 1\)</p>
+                            <p class="formula-math">\(1 + \tan^2 \theta = \sec^2 \theta\)</p>
+                            <p class="formula-math">\(1 + \cot^2 \theta = \csc^2 \theta\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Hubungan fundamental antara fungsi trigonometri.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> Jika \(\sin \theta = 0.6\), maka \(\cos \theta = 0.8\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card full-width" data-keywords="sudut istimewa 30 45 60 90">
+                        <h3 class="formula-title">Tabel Sudut Istimewa</h3>
+                        <div class="table-container">
+                            <table class="trig-table">
+                                <tr>
+                                    <th>Sudut</th>
+                                    <th>0°</th>
+                                    <th>30°</th>
+                                    <th>45°</th>
+                                    <th>60°</th>
+                                    <th>90°</th>
+                                </tr>
+                                <tr>
+                                    <td><strong>sin</strong></td>
+                                    <td>0</td>
+                                    <td>\(\frac{1}{2}\)</td>
+                                    <td>\(\frac{1}{2}\sqrt{2}\)</td>
+                                    <td>\(\frac{1}{2}\sqrt{3}\)</td>
+                                    <td>1</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>cos</strong></td>
+                                    <td>1</td>
+                                    <td>\(\frac{1}{2}\sqrt{3}\)</td>
+                                    <td>\(\frac{1}{2}\sqrt{2}\)</td>
+                                    <td>\(\frac{1}{2}\)</td>
+                                    <td>0</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>tan</strong></td>
+                                    <td>0</td>
+                                    <td>\(\frac{1}{3}\sqrt{3}\)</td>
+                                    <td>1</td>
+                                    <td>\(\sqrt{3}\)</td>
+                                    <td>∞</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="jumlah selisih sudut trigonometri">
+                        <h3 class="formula-title">Rumus Jumlah & Selisih</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\sin(A + B) = \sin A \cos B + \cos A \sin B\)</p>
+                            <p class="formula-math">\(\sin(A - B) = \sin A \cos B - \cos A \sin B\)</p>
+                            <p class="formula-math">\(\cos(A + B) = \cos A \cos B - \sin A \sin B\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Rumus untuk menghitung sin dan cos dari penjumlahan/pengurangan sudut.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="sudut ganda 2a trigonometri">
+                        <h3 class="formula-title">Rumus Sudut Ganda</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\sin 2A = 2\sin A \cos A\)</p>
+                            <p class="formula-math">\(\cos 2A = \cos^2 A - \sin^2 A\)</p>
+                            <p class="formula-math">\(\cos 2A = 2\cos^2 A - 1 = 1 - 2\sin^2 A\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Rumus untuk menghitung fungsi trigonometri sudut yang dikali dua.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="aturan sinus segitiga">
+                        <h3 class="formula-title">Aturan Sinus</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Perbandingan sisi dengan sinus sudut di hadapannya pada segitiga sembarang.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> Digunakan untuk mencari sisi atau sudut yang belum diketahui.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="aturan cosinus segitiga">
+                        <h3 class="formula-title">Aturan Cosinus</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(a^2 = b^2 + c^2 - 2bc \cos A\)</p>
+                            <p class="formula-math">\(b^2 = a^2 + c^2 - 2ac \cos B\)</p>
+                            <p class="formula-math">\(c^2 = a^2 + b^2 - 2ab \cos C\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Generalisasi teorema Pythagoras untuk segitiga sembarang.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="luas segitiga trigonometri">
+                        <h3 class="formula-title">Luas Segitiga</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(L = \frac{1}{2}ab \sin C\)</p>
+                            <p class="formula-math">\(L = \frac{1}{2}bc \sin A\)</p>
+                            <p class="formula-math">\(L = \frac{1}{2}ac \sin B\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Menghitung luas segitiga menggunakan dua sisi dan sudut apitnya.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(a=5, b=6, C=30° \Rightarrow L = 7.5\)
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Kalkulus -->
+            <section id="kalkulus" class="page-section">
+                <h1 class="section-title">Kalkulus</h1>
+                
+                <div class="formula-grid">
+                    <div class="formula-card" data-keywords="limit dasar kalkulus">
+                        <h3 class="formula-title">Limit Dasar</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\lim_{x \to a} c = c\)</p>
+                            <p class="formula-math">\(\lim_{x \to a} x = a\)</p>
+                            <p class="formula-math">\(\lim_{x \to a} [f(x) \pm g(x)] = \lim_{x \to a} f(x) \pm \lim_{x \to a} g(x)\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Sifat-sifat dasar limit untuk menghitung nilai fungsi saat mendekati suatu titik.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(\lim_{x \to 3} (2x + 1) = 7\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="limit trigonometri tak tentu">
+                        <h3 class="formula-title">Limit Bentuk Tak Tentu</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\lim_{x \to 0} \frac{\sin x}{x} = 1\)</p>
+                            <p class="formula-math">\(\lim_{x \to 0} \frac{\tan x}{x} = 1\)</p>
+                            <p class="formula-math">\(\lim_{x \to 0} \frac{1 - \cos x}{x} = 0\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Limit khusus untuk fungsi trigonometri yang sering digunakan.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="turunan derivative dasar">
+                        <h3 class="formula-title">Rumus Turunan Dasar</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\frac{d}{dx}(c) = 0\)</p>
+                            <p class="formula-math">\(\frac{d}{dx}(x^n) = nx^{n-1}\)</p>
+                            <p class="formula-math">\(\frac{d}{dx}(cf(x)) = c f'(x)\)</p>
+                            <p class="formula-math">\(\frac{d}{dx}[f(x) \pm g(x)] = f'(x) \pm g'(x)\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Aturan dasar diferensiasi untuk mencari kecepatan perubahan fungsi.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(\frac{d}{dx}(3x^2) = 6x\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="aturan rantai product quotient rule">
+                        <h3 class="formula-title">Aturan Turunan Lanjutan</h3>
+                        <div class="formula-content">
+                            <p class="formula-math"><strong>Product:</strong> \((uv)' = u'v + uv'\)</p>
+                            <p class="formula-math"><strong>Quotient:</strong> \(\left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}\)</p>
+                            <p class="formula-math"><strong>Chain:</strong> \(\frac{d}{dx}f(g(x)) = f'(g(x)) \cdot g'(x)\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Aturan untuk turunan fungsi yang lebih kompleks.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="turunan trigonometri sin cos tan">
+                        <h3 class="formula-title">Turunan Fungsi Trigonometri</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\frac{d}{dx}(\sin x) = \cos x\)</p>
+                            <p class="formula-math">\(\frac{d}{dx}(\cos x) = -\sin x\)</p>
+                            <p class="formula-math">\(\frac{d}{dx}(\tan x) = \sec^2 x\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Turunan dari fungsi-fungsi trigonometri dasar.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="turunan eksponen logaritma ln">
+                        <h3 class="formula-title">Turunan Eksponen & Logaritma</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\frac{d}{dx}(e^x) = e^x\)</p>
+                            <p class="formula-math">\(\frac{d}{dx}(a^x) = a^x \ln a\)</p>
+                            <p class="formula-math">\(\frac{d}{dx}(\ln x) = \frac{1}{x}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Turunan fungsi eksponen dan logaritma natural.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="integral tak tentu dasar">
+                        <h3 class="formula-title">Integral Tak Tentu</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\int x^n \, dx = \frac{x^{n+1}}{n+1} + C\) untuk \(n \neq -1\)</p>
+                            <p class="formula-math">\(\int \frac{1}{x} \, dx = \ln |x| + C\)</p>
+                            <p class="formula-math">\(\int e^x \, dx = e^x + C\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Antiturunan atau kebalikan dari diferensiasi. C adalah konstanta integrasi.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(\int 3x^2 \, dx = x^3 + C\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="integral trigonometri sin cos">
+                        <h3 class="formula-title">Integral Fungsi Trigonometri</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\int \sin x \, dx = -\cos x + C\)</p>
+                            <p class="formula-math">\(\int \cos x \, dx = \sin x + C\)</p>
+                            <p class="formula-math">\(\int \sec^2 x \, dx = \tan x + C\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Integral dari fungsi-fungsi trigonometri dasar.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="integral tentu luas">
+                        <h3 class="formula-title">Integral Tentu</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\int_a^b f(x) \, dx = F(b) - F(a)\)</p>
+                            <p class="formula-math">Dimana \(F'(x) = f(x)\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Menghitung luas di bawah kurva dari a ke b menggunakan teorema fundamental kalkulus.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(\int_0^2 x^2 \, dx = \frac{8}{3}\)
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistika -->
+            <section id="statistika" class="page-section">
+                <h1 class="section-title">Statistika</h1>
+                
+                <div class="formula-grid">
+                    <div class="formula-card" data-keywords="mean rata-rata">
+                        <h3 class="formula-title">Mean (Rata-rata)</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(\bar{x} = \frac{\sum x_i}{n}\)</p>
+                            <p class="formula-math">Data berkelompok: \(\bar{x} = \frac{\sum f_i x_i}{\sum f_i}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Nilai tengah dari sekumpulan data, dihitung dengan menjumlahkan semua nilai dibagi banyaknya data.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> Data: 4, 6, 8, 10 → \(\bar{x} = 7\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="median nilai tengah">
+                        <h3 class="formula-title">Median</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">Data ganjil: \(Me = x_{\frac{n+1}{2}}\)</p>
+                            <p class="formula-math">Data genap: \(Me = \frac{x_{\frac{n}{2}} + x_{\frac{n}{2}+1}}{2}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Nilai tengah setelah data diurutkan. Membagi data menjadi dua bagian sama banyak.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> 2, 5, 7, 9 → Median = 6
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="modus frekuensi terbanyak">
+                        <h3 class="formula-title">Modus</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">Nilai yang paling sering muncul</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Data dengan frekuensi kemunculan terbanyak dalam kumpulan data.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> 3, 5, 5, 7, 9 → Modus = 5
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="range jangkauan">
+                        <h3 class="formula-title">Range (Jangkauan)</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(R = x_{max} - x_{min}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Selisih antara nilai terbesar dan terkecil dalam data.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> Data: 2, 5, 8, 12 → \(R = 10\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="variansi varians sebaran">
+                        <h3 class="formula-title">Variansi</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(s^2 = \frac{\sum (x_i - \bar{x})^2}{n}\)</p>
+                            <p class="formula-math">Atau: \(s^2 = \frac{\sum x_i^2}{n} - \bar{x}^2\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Ukuran sebaran data dari rata-ratanya. Semakin besar variansi, data semakin menyebar.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="standar deviasi simpangan baku">
+                        <h3 class="formula-title">Standar Deviasi</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(s = \sqrt{s^2}\)</p>
+                            <p class="formula-math">\(s = \sqrt{\frac{\sum (x_i - \bar{x})^2}{n}}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Akar kuadrat dari variansi, menunjukkan rata-rata jarak data dari mean.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> Semakin kecil s, data semakin homogen
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="peluang probabilitas">
+                        <h3 class="formula-title">Peluang</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(P(A) = \frac{n(A)}{n(S)}\)</p>
+                            <p class="formula-math">\(P(A \cup B) = P(A) + P(B) - P(A \cap B)\)</p>
+                            <p class="formula-math">\(P(A') = 1 - P(A)\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Kemungkinan terjadinya suatu kejadian, bernilai 0 sampai 1.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> Peluang dadu 6: \(P = \frac{1}{6}\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="permutasi urutan">
+                        <h3 class="formula-title">Permutasi</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(P(n, r) = \frac{n!}{(n-r)!}\)</p>
+                            <p class="formula-math">Permutasi siklis: \((n-1)!\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Susunan objek dengan memperhatikan urutan.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(P(5, 3) = \frac{5!}{2!} = 60\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="kombinasi pilihan">
+                        <h3 class="formula-title">Kombinasi</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(C(n, r) = \binom{n}{r} = \frac{n!}{r!(n-r)!}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Pemilihan objek tanpa memperhatikan urutan.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(C(5, 3) = \frac{5!}{3!2!} = 10\)
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fisika Matematika -->
+            <section id="fisika" class="page-section">
+                <h1 class="section-title">Fisika Matematika</h1>
+                
+                <div class="formula-grid">
+                    <div class="formula-card" data-keywords="vektor resultan komponen">
+                        <h3 class="formula-title">Vektor</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">Besar: \(|\vec{v}| = \sqrt{x^2 + y^2 + z^2}\)</p>
+                            <p class="formula-math">Dot product: \(\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos \theta\)</p>
+                            <p class="formula-math">Cross product: \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin \theta\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Vektor adalah besaran yang memiliki nilai dan arah. Digunakan untuk merepresentasikan gaya, kecepatan, percepatan.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(\vec{v} = (3, 4) \Rightarrow |\vec{v}| = 5\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="glb gerak lurus beraturan">
+                        <h3 class="formula-title">Gerak Lurus Beraturan (GLB)</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(v = \frac{s}{t}\)</p>
+                            <p class="formula-math">\(s = v \times t\)</p>
+                            <p class="formula-math">\(t = \frac{s}{v}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Gerak dengan kecepatan konstan. v = kecepatan, s = jarak, t = waktu.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(v = 20\text{ m/s}, t = 5\text{ s} \Rightarrow s = 100\text{ m}\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="glbb gerak lurus berubah beraturan percepatan">
+                        <h3 class="formula-title">Gerak Lurus Berubah Beraturan (GLBB)</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(v_t = v_0 + at\)</p>
+                            <p class="formula-math">\(s = v_0t + \frac{1}{2}at^2\)</p>
+                            <p class="formula-math">\(v_t^2 = v_0^2 + 2as\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Gerak dengan percepatan konstan. a = percepatan, v₀ = kecepatan awal, vₜ = kecepatan akhir.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(v_0 = 0, a = 10\text{ m/s}^2, t = 3\text{s} \Rightarrow v_t = 30\text{ m/s}\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="gerak jatuh bebas gravitasi">
+                        <h3 class="formula-title">Gerak Jatuh Bebas</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(v_t = gt\)</p>
+                            <p class="formula-math">\(h = \frac{1}{2}gt^2\)</p>
+                            <p class="formula-math">\(v_t^2 = 2gh\)</p>
+                            <p class="formula-math">\(g \approx 10\text{ m/s}^2\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Gerak benda yang jatuh hanya dipengaruhi gravitasi, tanpa kecepatan awal.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> Jatuh dari 20m: \(v = \sqrt{2 \times 10 \times 20} = 20\text{ m/s}\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="gerak parabola proyektil">
+                        <h3 class="formula-title">Gerak Parabola</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(x = v_0 \cos \theta \cdot t\)</p>
+                            <p class="formula-math">\(y = v_0 \sin \theta \cdot t - \frac{1}{2}gt^2\)</p>
+                            <p class="formula-math">Jarak maks: \(R = \frac{v_0^2 \sin 2\theta}{g}\)</p>
+                            <p class="formula-math">Tinggi maks: \(H = \frac{v_0^2 \sin^2 \theta}{2g}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Perpaduan GLB horizontal dan GLBB vertikal, membentuk lintasan parabola.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="hukum newton gaya">
+                        <h3 class="formula-title">Hukum Newton</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">I: \(\sum F = 0\) (benda diam/bergerak konstan)</p>
+                            <p class="formula-math">II: \(F = ma\)</p>
+                            <p class="formula-math">III: \(F_{aksi} = -F_{reaksi}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Hukum dasar dinamika yang menjelaskan hubungan gaya, massa, dan percepatan.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(m = 5\text{ kg}, a = 2\text{ m/s}^2 \Rightarrow F = 10\text{ N}\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="energi kinetik potensial mekanik">
+                        <h3 class="formula-title">Energi</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">Kinetik: \(E_k = \frac{1}{2}mv^2\)</p>
+                            <p class="formula-math">Potensial: \(E_p = mgh\)</p>
+                            <p class="formula-math">Mekanik: \(E_m = E_k + E_p\)</p>
+                            <p class="formula-math">Hukum kekekalan: \(E_{awal} = E_{akhir}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Energi kinetik = energi gerak, Energi potensial = energi posisi.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(m=2\text{kg}, v=10\text{m/s} \Rightarrow E_k = 100\text{ J}\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="usaha daya">
+                        <h3 class="formula-title">Usaha & Daya</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">Usaha: \(W = F \times s \times \cos \theta\)</p>
+                            <p class="formula-math">\(W = \Delta E_k\)</p>
+                            <p class="formula-math">Daya: \(P = \frac{W}{t} = Fv\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Usaha = energi yang dipindahkan oleh gaya. Daya = laju usaha terhadap waktu.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(F=20\text{N}, s=5\text{m} \Rightarrow W = 100\text{ J}\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="momentum impuls tumbukan">
+                        <h3 class="formula-title">Momentum & Impuls</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">Momentum: \(p = mv\)</p>
+                            <p class="formula-math">Impuls: \(I = F \times t = \Delta p\)</p>
+                            <p class="formula-math">Kekekalan: \(\sum p_{awal} = \sum p_{akhir}\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Momentum = ukuran kesulitan menghentikan benda bergerak.
+                        </div>
+                        <div class="formula-example">
+                            <strong>Contoh:</strong> \(m=3\text{kg}, v=5\text{m/s} \Rightarrow p = 15\text{ kg·m/s}\)
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="gerak melingkar sentripetal">
+                        <h3 class="formula-title">Gerak Melingkar</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(v = \omega r\)</p>
+                            <p class="formula-math">\(a_s = \frac{v^2}{r} = \omega^2 r\)</p>
+                            <p class="formula-math">\(F_s = \frac{mv^2}{r} = m\omega^2 r\)</p>
+                            <p class="formula-math">\(\omega = \frac{2\pi}{T} = 2\pi f\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> ω = kecepatan sudut, aₛ = percepatan sentripetal, Fₛ = gaya sentripetal.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="gravitasi planet bumi">
+                        <h3 class="formula-title">Gravitasi</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">\(F = G\frac{m_1m_2}{r^2}\)</p>
+                            <p class="formula-math">\(g = G\frac{M}{R^2}\)</p>
+                            <p class="formula-math">\(G = 6.67 \times 10^{-11}\text{ Nm}^2/\text{kg}^2\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> Gaya tarik menarik antara dua massa. G = konstanta gravitasi universal.
+                        </div>
+                    </div>
+
+                    <div class="formula-card" data-keywords="tekanan hidrostatika fluida">
+                        <h3 class="formula-title">Tekanan & Fluida</h3>
+                        <div class="formula-content">
+                            <p class="formula-math">Tekanan: \(P = \frac{F}{A}\)</p>
+                            <p class="formula-math">Hidrostatika: \(P = \rho gh\)</p>
+                            <p class="formula-math">Hukum Pascal: \(P_1 = P_2\)</p>
+                            <p class="formula-math">Archimedes: \(F_A = \rho g V\)</p>
+                        </div>
+                        <div class="formula-desc">
+                            <strong>Penjelasan:</strong> ρ = massa jenis, Fₐ = gaya apung.
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- No Results Message -->
+        <div id="noResults" class="no-results" style="display: none;">
+            <h2>🔍 Tidak ada hasil ditemukan</h2>
+            <p>Coba kata kunci lain atau hapus pencarian</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
